@@ -106,7 +106,7 @@ For a simple portable ZIP, include these files from `src-tauri/target/release/`:
 
 ```text
 GDL-GUI-Portable/
-  tauri-app.exe
+  gdl-gui.exe
   gdl-gui.portable
   data/              # optional; app creates this on first run
 ```
@@ -121,14 +121,14 @@ bun run portable:marker
 Then zip:
 
 ```text
-src-tauri/target/release/tauri-app.exe
+src-tauri/target/release/gdl-gui.exe
 src-tauri/target/release/gdl-gui.portable
 ```
 
 Usage:
 
 1. Unzip anywhere.
-2. Run `tauri-app.exe`.
+2. Run `gdl-gui.exe`.
 3. App detects `gdl-gui.portable`.
 4. App stores data in adjacent `data/`.
 
@@ -179,14 +179,7 @@ Responsibilities:
 
 ## Screenshots
 
-Placeholder:
-
-- Dashboard
-- Queue
-- Profiles
-- Logs
-- History
-- Settings
+![GDL GUI Screenshot](public/app.png)
 
 ## License note
 
